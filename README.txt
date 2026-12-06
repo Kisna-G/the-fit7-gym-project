@@ -12,6 +12,3 @@ fit7/
     images/             photos (.webp) and video posters (.jpg)
     videos/             six .mp4 files
 
-To open locally: double-click index.html.
-To publish: upload everything inside this folder to a GitHub repository,
-then turn on GitHub Pages (Settings > Pages > main branch).
