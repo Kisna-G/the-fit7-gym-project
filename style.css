@@ -1,0 +1,1096 @@
+/*
+    FIT7 Haridwar - colour palette
+    Main red:        #D71920  (buttons, bands, borders)
+    Light red:       #FF4D55  (text on dark backgrounds)
+    Dark red:        #A81218  (button hover)
+    Black:           #0D0D0D  (hero, navbar, footer)
+    Charcoal:        #1A1A1A  (dark sections)
+    White:           #FFFFFF
+    Light grey:      #F2F2F2  (alternate sections)
+    Fonts: Oswald (Google Font) for headings, Arial for body text.
+    Mobile-first: base styles are for phones, the media query adds tablet/desktop.
+    Extra properties used for the look: box-sizing, border-radius, box-shadow,
+    transition, max-width, z-index, line-height, text-decoration, cursor,
+    opacity, overflow, white-space, @keyframes animation and transform (for the
+    moving word band and the pulsing button).
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #1A1A1A;
+    background-color: #FFFFFF;
+}
+
+::selection {
+    background-color: #D71920;
+    color: #FFFFFF;
+}
+
+/* ---------- Headings and text ---------- */
+h1, h2, h3 {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 0 0 16px 0;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 0 0 16px 0;
+}
+
+h3 {
+    font-size: 20px;
+    margin: 0 0 8px 0;
+}
+
+p {
+    max-width: 500px;
+    line-height: 1.6;
+    margin: 0 0 16px 0;
+}
+
+li {
+    line-height: 1.8;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+/* ---------- Page layout ---------- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.section {
+    padding: 48px 0;
+}
+
+.light-section {
+    background-color: #F2F2F2;
+}
+
+.dark-section {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+}
+
+.page-title {
+    background-color: #0D0D0D;
+    color: #FFFFFF;
+    padding: 48px 0;
+    border-bottom: 6px solid #D71920;
+}
+
+.page-title h1::first-letter {
+    color: #FF4D55;
+}
+
+/* ---------- Navbar (sticky) ---------- */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #0D0D0D;
+}
+
+.navbar-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px 16px;
+}
+
+.brand {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 26px;
+    font-weight: bold;
+    font-style: italic;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.brand span {
+    color: #FF4D55;
+    font-size: 32px;
+}
+
+#menu-button {
+    background-color: #D71920;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* On phones the links are hidden until the Menu button adds class "open" */
+.menu-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+}
+
+.menu-links.open {
+    display: flex;
+}
+
+.menu-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 0;
+    border-bottom: 1px solid #333333;
+    transition: color 0.3s;
+}
+
+.menu-links a:hover {
+    color: #FF4D55;
+}
+
+.menu-links a.active {
+    color: #FF4D55;
+    border-bottom: 3px solid #D71920;
+}
+
+.menu-links a.nav-cta {
+    background-color: #D71920;
+    color: #FFFFFF;
+    text-align: center;
+    border-radius: 6px;
+    border-bottom: none;
+    margin-top: 10px;
+}
+
+.menu-links a.nav-cta:hover {
+    background-color: #A81218;
+    color: #FFFFFF;
+}
+
+/* ---------- Buttons (combine classes: button + button-light) ---------- */
+.button {
+    display: inline-block;
+    background-color: #D71920;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    padding: 16px 28px;
+    margin: 8px 8px 0 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #A81218;
+}
+
+.button-light {
+    background-color: #FFFFFF;
+    color: #1A1A1A;
+}
+
+.button-light:hover {
+    background-color: #DDDDDD;
+}
+
+.button-dark {
+    background-color: #0D0D0D;
+}
+
+.button-dark:hover {
+    background-color: #000000;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    background-color: #0D0D0D;
+    color: #FFFFFF;
+    padding: 48px 0 56px 0;
+}
+
+.hero-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1 1 320px;
+}
+
+.hero-image {
+    flex: 1 1 280px;
+    max-width: 420px;
+}
+
+/* Red block behind the photo made with a hard box-shadow */
+.photo-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 14px 14px 0 #D71920;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #D71920;
+    color: #FFFFFF;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 6px 16px;
+    margin: 0 0 16px 0;
+}
+
+.rotating {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#rotating-word {
+    color: #FF4D55;
+}
+
+/* ---------- Stats band ---------- */
+.stats {
+    background-color: #D71920;
+    color: #FFFFFF;
+    padding: 32px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    text-align: center;
+}
+
+.stat-number {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 46px;
+    font-weight: bold;
+    font-style: italic;
+    margin: 0;
+}
+
+.stat-label {
+    margin: 0 auto;
+}
+
+/* ---------- Word ticker ---------- */
+.ticker {
+    background-color: #1A1A1A;
+    padding: 16px 0;
+}
+
+.ticker-words {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+}
+
+.ticker-words span {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.ticker-words span.hot {
+    color: #FF4D55;
+}
+
+/* ---------- Cards (Grid) ---------- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border-top: 4px solid #D71920;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.card:hover {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+}
+
+.card a {
+    color: #D71920;
+    font-weight: bold;
+}
+
+.card:hover a {
+    color: #FF4D55;
+}
+
+.program-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.program-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.stars {
+    color: #D71920;
+    font-size: 20px;
+    margin: 0 0 8px 0;
+}
+
+.card:hover .stars {
+    color: #FF4D55;
+}
+
+.who {
+    font-weight: bold;
+    margin: 0;
+}
+
+/* ---------- Tabs (Choose your training) ---------- */
+.tab-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.tab-button {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tab-button:hover {
+    background-color: #A81218;
+}
+
+.tab-button.active {
+    background-color: #D71920;
+}
+
+.panel {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+}
+
+.panel img {
+    flex: 1 1 260px;
+    max-width: 340px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 10px 10px 0 #D71920;
+}
+
+.panel-text {
+    flex: 1 1 280px;
+}
+
+/* ---------- Goal finder ---------- */
+.goal-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.goal-result {
+    background-color: #FFFFFF;
+    border-left: 6px solid #D71920;
+    border-radius: 6px;
+    padding: 16px;
+    margin-top: 20px;
+    font-weight: bold;
+    max-width: 600px;
+}
+
+/* ---------- Split layouts ---------- */
+.split {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 32px;
+}
+
+.split > div {
+    flex: 1 1 320px;
+}
+
+.split img {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    margin-bottom: 16px;
+    align-self: flex-start;
+    border-radius: 10px;
+}
+
+.big-quote {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: bold;
+    line-height: 1.1;
+    margin: 0 0 16px 0;
+}
+
+.big-quote span {
+    color: #FF4D55;
+}
+
+/* ---------- Call to action band ---------- */
+.cta-band {
+    background-color: #D71920;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 48px 16px;
+}
+
+.cta-band p {
+    margin: 0 auto 16px auto;
+}
+
+/* ---------- Tables ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+th, td {
+    border: 1px solid #BBBBBB;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+}
+
+tbody tr:nth-of-type(even) {
+    background-color: #F2F2F2;
+}
+
+/* ---------- Gallery ---------- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    align-items: start;
+}
+
+.gallery-img {
+    width: 100%;
+    height: auto;
+    border: 3px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.gallery-img:hover {
+    border-color: #D71920;
+}
+
+/* Clicking adds class "enlarged": the photo takes 2 columns */
+.gallery-img.enlarged {
+    grid-column: span 2;
+    border-color: #D71920;
+}
+
+/* ---------- Testimonials ---------- */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.story video,
+.story img {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.proof-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.proof-grid img {
+    flex: 1 1 260px;
+    min-width: 0;
+    max-width: 420px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ---------- Contact page ---------- */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 14px;
+}
+
+.form-label {
+    font-weight: bold;
+    margin: 18px 0 0 0;
+}
+
+.textbox {
+    width: 100%;
+    font-size: 16px;
+    padding: 12px;
+    margin-top: 6px;
+    border: 2px solid #1A1A1A;
+    border-radius: 6px;
+}
+
+.choice {
+    font-weight: normal;
+    padding: 10px 0;
+}
+
+/* ---------- FAQ ---------- */
+.faq-question {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.faq-question:hover {
+    background-color: #D71920;
+}
+
+.faq-answer {
+    background-color: #FFFFFF;
+    max-width: none;
+    padding: 14px;
+    margin: 0;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background-color: #0D0D0D;
+    color: #FFFFFF;
+    padding: 32px 0 40px 0;
+}
+
+.footer a {
+    color: #FF4D55;
+}
+
+.footer-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* ---------- Loading screen ---------- */
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+    background-color: #0D0D0D;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.6s;
+}
+
+.loader.done {
+    opacity: 0;
+}
+
+.loader.hidden {
+    display: none;
+}
+
+.loader-brand {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 64px;
+    font-weight: bold;
+    font-style: italic;
+    margin: 0 0 16px 0;
+}
+
+.loader-brand span {
+    color: #D71920;
+}
+
+.loader-bar {
+    display: flex;
+    gap: 4px;
+}
+
+.loader-bar span {
+    width: 22px;
+    height: 14px;
+    background-color: #333333;
+    transition: background-color 0.2s;
+}
+
+.loader-bar span.on {
+    background-color: #D71920;
+}
+
+.loader-text {
+    margin: 16px 0 0 0;
+    text-align: center;
+}
+
+/* ---------- Scroll progress bar (top of page) ---------- */
+.progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 5px;
+    z-index: 50;
+    background-color: #D71920;
+}
+
+/* ---------- Scroll reveal: starts hidden, fades in when scrolled to ---------- */
+.js .reveal {
+    opacity: 0;
+    position: relative;
+    top: 40px;
+    transition: opacity 0.8s, top 0.8s;
+}
+
+.js .reveal.show {
+    opacity: 1;
+    top: 0;
+}
+
+/* ---------- Moving word band ---------- */
+.marquee {
+    background-color: #1A1A1A;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 14px 0;
+}
+
+.marquee-track {
+    display: inline-block;
+    animation: slideleft 30s linear infinite;
+}
+
+.marquee-track span {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: bold;
+    color: #FFFFFF;
+    padding: 0 24px;
+}
+
+.marquee-track span:nth-of-type(even) {
+    color: #FF4D55;
+}
+
+@keyframes slideleft {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* ---------- Pulsing button ---------- */
+.pulse {
+    animation: pulsing 2s infinite;
+}
+
+@keyframes pulsing {
+    0% {
+        box-shadow: 0 0 0 0 rgba(215, 25, 32, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 16px rgba(215, 25, 32, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(215, 25, 32, 0);
+    }
+}
+
+.button-dark.pulse {
+    animation-name: pulsingdark;
+}
+
+@keyframes pulsingdark {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.8);
+    }
+    70% {
+        box-shadow: 0 0 0 16px rgba(255, 255, 255, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+    }
+}
+
+/* ---------- Services list (click a row to open it) ---------- */
+.service {
+    border-bottom: 2px solid #1A1A1A;
+}
+
+.service-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    background-color: #FFFFFF;
+    color: #1A1A1A;
+    border: none;
+    padding: 20px 8px;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.service-row:hover {
+    background-color: #D71920;
+    color: #FFFFFF;
+}
+
+.service-number {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: bold;
+    color: #D71920;
+}
+
+.service-row:hover .service-number {
+    color: #FFFFFF;
+}
+
+.service-name {
+    flex: 1;
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.service-icon {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.service-panel {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+    background-color: #F2F2F2;
+    padding: 24px 8px;
+}
+
+.service-panel img {
+    flex: 1 1 240px;
+    min-width: 0;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    align-self: flex-start;
+    border-radius: 10px;
+    box-shadow: 10px 10px 0 #D71920;
+}
+
+.service-panel .hidden,
+.service-panel.hidden {
+    display: none;
+}
+
+/* ---------- Journey cards and quote ---------- */
+.journey-number {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 46px;
+    font-style: italic;
+    font-weight: bold;
+    color: #D71920;
+    margin: 0;
+}
+
+.quote-section {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.quote-section p {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#daily-quote {
+    max-width: 800px;
+    transition: opacity 0.4s;
+}
+
+#daily-quote.fade {
+    opacity: 0;
+}
+
+.wide-image {
+    display: block;
+    width: 100%;
+    max-width: 880px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ---------- Cartoon lifter (bottom right, follows the scroll) ---------- */
+.lifter {
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+    z-index: 30;
+    width: 112px;
+    background-color: #0D0D0D;
+    border: 2px solid #D71920;
+    border-radius: 12px;
+    padding: 6px;
+    pointer-events: none;
+}
+
+.lifter-text {
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0 0 2px 0;
+}
+
+.lifter-svg {
+    display: block;
+    width: 96px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* The body bobs gently all the time, like he is breathing */
+.l-figure {
+    animation: breathe 2s ease-in-out infinite;
+}
+
+@keyframes breathe {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-2px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Arms stretch from the shoulder (y = 62). The bar group moves up and down. */
+.l-arm {
+    transform-origin: 0 62px;
+    transition: transform 0.45s;
+}
+
+.l-bar-group {
+    transition: transform 0.45s;
+}
+
+/* Six lift levels. script.js picks one from how far you have scrolled. */
+.lift-0 .l-arm { transform: scaleY(1); }
+.lift-0 .l-bar-group { transform: translateY(0); }
+.lift-1 .l-arm { transform: scaleY(0.63); }
+.lift-1 .l-bar-group { transform: translateY(-14px); }
+.lift-2 .l-arm { transform: scaleY(0.26); }
+.lift-2 .l-bar-group { transform: translateY(-28px); }
+.lift-3 .l-arm { transform: scaleY(-0.05); }
+.lift-3 .l-bar-group { transform: translateY(-40px); }
+.lift-4 .l-arm { transform: scaleY(-0.58); }
+.lift-4 .l-bar-group { transform: translateY(-60px); }
+.lift-5 .l-arm { transform: scaleY(-1.68); }
+.lift-5 .l-bar-group { transform: translateY(-102px); }
+
+/* ---------- Video cards ---------- */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.video-card video {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.dark-section .card {
+    color: #1A1A1A;
+}
+
+.dark-section .card:hover {
+    color: #FFFFFF;
+}
+
+/* ---------- Service art block (for services without a photo) ---------- */
+.service-art {
+    flex: 1 1 240px;
+    max-width: 340px;
+    background-color: #1A1A1A;
+    border-radius: 10px;
+    box-shadow: 10px 10px 0 #D71920;
+    padding: 24px;
+    text-align: center;
+}
+
+.service-art p {
+    font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: bold;
+    color: #FFFFFF;
+    max-width: none;
+    margin: 0;
+}
+
+.service-art p:nth-of-type(2) {
+    color: #FF4D55;
+}
+
+/* Section headings get a red marker on the left */
+.section h2 {
+    border-left: 6px solid #D71920;
+    padding-left: 12px;
+}
+
+@media (max-width: 480px) {
+    .lifter {
+        width: 88px;
+    }
+
+    .lifter-svg {
+        width: 72px;
+    }
+}
+
+/* ---------- Tablet and desktop (min-width = mobile first) ---------- */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    .menu-links {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        width: auto;
+    }
+
+    .menu-links a {
+        border-bottom: none;
+        padding: 8px 0;
+        margin-left: 20px;
+    }
+
+    .menu-links a.nav-cta {
+        padding: 10px 18px;
+        margin-top: 0;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .big-quote {
+        font-size: 46px;
+    }
+}

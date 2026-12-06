@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programs | FIT7 Haridwar</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <div id="progress" class="progress"></div>
+
+    <!-- Navbar: the page you are on gets class "active" -->
+    <header class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="brand">FIT<span>7</span> Haridwar</a>
+            <button type="button" id="menu-button">Menu</button>
+            <nav id="menu-links" class="menu-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="programs.html" class="active">Programs</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html#booking" class="nav-cta">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Programs</h1>
+                <p>Seven ways to get stronger. Pick yours.</p>
+            </div>
+        </section>
+
+        <section class="section light-section">
+            <div class="container">
+                <h2 class="reveal">Not Sure Where To Start?</h2>
+                <p>Tap your goal and we will point you to a program.</p>
+                <div class="goal-buttons">
+                    <button type="button" class="tab-button goal-button" data-goal="muscle">Build muscle</button>
+                    <button type="button" class="tab-button goal-button" data-goal="lose">Lose weight</button>
+                    <button type="button" class="tab-button goal-button" data-goal="fun">Have fun with friends</button>
+                    <button type="button" class="tab-button goal-button" data-goal="compete">Push my limits</button>
+                </div>
+                <p id="goal-result" class="goal-result hidden"></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="reveal">All Services</h2>
+                <p>Tap a service to see what will happen.</p>
+                <div class="reveal service">
+                    <button type="button" class="service-row">
+                        <span class="service-number">01</span>
+                        <span class="service-name">Strength &amp; Weight Training</span>
+                        <span class="service-icon">+</span>
+                    </button>
+                    <div class="service-panel hidden">
+                        <img src="./images/strength-grip.webp" alt="Member gripping a barbell before a deadlift at FIT7 Haridwar" width="400">
+                        <div class="panel-text">
+                            <p>Free weights and machines to build real muscle and power.</p>
+                            <p class="who">What will happen:</p>
+                            <ol>
+                            <li>A trainer shows you the right form on each machine and free weight.</li>
+                            <li>You start light and add weight a little every week.</li>
+                            <li>You track your progress and celebrate every personal best.</li>
+                            </ol>
+                            <a href="contact.html#booking" class="button">Try It Free</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal service">
+                    <button type="button" class="service-row">
+                        <span class="service-number">02</span>
+                        <span class="service-name">Cardio &amp; Endurance</span>
+                        <span class="service-icon">+</span>
+                    </button>
+                    <div class="service-panel hidden">
+                        <img src="./images/cable-wide.webp" alt="Member training near the cardio machines at FIT7 Haridwar" width="400">
+                        <div class="panel-text">
+                            <p>Build stamina and keep your heart strong with cardio machines and endurance work.</p>
+                            <p class="who">What will happen:</p>
+                            <ol>
+                            <li>You warm up and pick a machine that suits your level.</li>
+                            <li>You build time and effort slowly, so it feels good, not scary.</li>
+                            <li>Your stamina grows and everyday life gets easier.</li>
+                            </ol>
+                            <a href="contact.html#booking" class="button">Try It Free</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal service">
+                    <button type="button" class="service-row">
+                        <span class="service-number">03</span>
+                        <span class="service-name">Personal Training</span>
+                        <span class="service-icon">+</span>
+                    </button>
+                    <div class="service-panel hidden">
+                        <img src="./images/gym-hero.webp" alt="Member training with dumbbells at FIT7 Haridwar" width="400">
+                        <div class="panel-text">
+                            <p>One-to-one coaching with a plan built around your goal, so every session counts.</p>
+                            <p class="who">What will happen:</p>
+                            <ol>
+                            <li>You tell your coach your goal and your starting point.</li>
+                            <li>Your coach builds a plan made only for you.</li>
+                            <li>Every session you get feedback, so you improve faster.</li>
+                            </ol>
+                            <a href="contact.html#booking" class="button">Try It Free</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal service">
+                    <button type="button" class="service-row">
+                        <span class="service-number">04</span>
+                        <span class="service-name">CrossFit / Functional</span>
+                        <span class="service-icon">+</span>
+                    </button>
+                    <div class="service-panel hidden">
+                        <img src="./images/gym-deadlift.webp" alt="Two members working on a barbell lift at FIT7 Haridwar" width="400">
+                        <div class="panel-text">
+                            <p>High-energy full-body workouts that mix strength, speed and stamina.</p>
+                            <p class="who">What will happen:</p>
+                            <ol>
+                            <li>A coach explains the workout of the day and the moves.</li>
+                            <li>You work hard with the group, with options for your level.</li>
+                            <li>You finish tired, proud and ready to come back.</li>
+                            </ol>
+                            <a href="contact.html#booking" class="button">Try It Free</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal service">
+                    <button type="button" class="service-row">
+                        <span class="service-number">05</span>
+                        <span class="service-name">Hyrox</span>
+                        <span class="service-icon">+</span>
+                    </button>
+                    <div class="service-panel hidden">
+                        <img src="./images/cable-training.webp" alt="Member training on the cable machine at FIT7 Haridwar" width="400">
+                        <div class="panel-text">
+                            <p>Race-style training that mixes running with strength stations. Great for members who love a challenge.</p>
+                            <p class="who">What will happen:</p>
+                            <ol>
+                            <li>You learn the running and strength stations used in the race.</li>
+                            <li>You practise them back to back to build race fitness.</li>
+                            <li>You push your limits and test yourself against the clock.</li>
+                            </ol>
+                            <a href="contact.html#booking" class="button">Try It Free</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal service">
+                    <button type="button" class="service-row">
+                        <span class="service-number">06</span>
+                        <span class="service-name">Pickleball</span>
+                        <span class="service-icon">+</span>
+                    </button>
+                    <div class="service-panel hidden">
+                        <img src="./images/pickleball-court.webp" alt="Member standing on the FIT7 pickleball court" width="400">
+                        <div class="panel-text">
+                            <p>Play pickleball after your workout with other fitness lovers. Fun, social and easy to start.</p>
+                            <p class="who">What will happen:</p>
+                            <ol>
+                            <li>You learn the basic rules in a few minutes.</li>
+                            <li>You play with other members, no experience needed.</li>
+                            <li>You join tournaments and meet the community.</li>
+                            </ol>
+                            <a href="contact.html#booking" class="button">Try It Free</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal service">
+                    <button type="button" class="service-row">
+                        <span class="service-number">07</span>
+                        <span class="service-name">Group Classes (Zumba, Dance &amp; Yoga)</span>
+                        <span class="service-icon">+</span>
+                    </button>
+                    <div class="service-panel hidden">
+                        <div class="service-art"><p>Zumba</p><p>Dance</p><p>Yoga</p></div>
+                        <div class="panel-text">
+                            <p>Move to music in Zumba and dance, or slow down with yoga.</p>
+                            <p class="who">What will happen:</p>
+                            <ol>
+                            <li>You join a class in the studio with other members.</li>
+                            <li>The instructor leads every move, so you can simply follow.</li>
+                            <li>You leave with a smile, a sweat and new friends.</li>
+                            </ol>
+                            <a href="contact.html#booking" class="button">Try It Free</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section light-section">
+            <div class="container">
+                <h2 class="reveal">Programs At A Glance</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Program</th>
+                            <th>Best for</th>
+                            <th>Style</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Strength &amp; Weight Training</td>
+                            <td>Building muscle and power</td>
+                            <td>Gym floor</td>
+                        </tr>
+                        <tr>
+                            <td>Cardio &amp; Endurance</td>
+                            <td>Stamina and heart health</td>
+                            <td>Gym floor</td>
+                        </tr>
+                        <tr>
+                            <td>Personal Training</td>
+                            <td>A plan made just for you</td>
+                            <td>One-to-one</td>
+                        </tr>
+                        <tr>
+                            <td>CrossFit / Functional</td>
+                            <td>Full-body fitness</td>
+                            <td>Coached workouts</td>
+                        </tr>
+                        <tr>
+                            <td>Hyrox</td>
+                            <td>Runners and competitive lifters</td>
+                            <td>Race-style training</td>
+                        </tr>
+                        <tr>
+                            <td>Pickleball</td>
+                            <td>Fun after your workout</td>
+                            <td>Play with others</td>
+                        </tr>
+                        <tr>
+                            <td>Group Classes (Zumba, Dance &amp; Yoga)</td>
+                            <td>Fun and flexibility</td>
+                            <td>Studio classes</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Call 073007 30093 to ask about batch timings. We close at 10 PM.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <h2 class="reveal">Not sure? Try us free</h2>
+            <a href="contact.html#booking" class="button button-dark pulse">Book Now</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-title">FIT7 by M. S. Dhoni Health Club &amp; Studio, Haridwar</p>
+            <p>Third Floor, Max Mall, opposite Jagat Petrol Pump, Ranipur Mod, Haridwar, Uttarakhand 249407</p>
+            <p>Call: <a href="tel:07300730093">073007 30093</a> | Closes at 10 PM</p>
+            <p>
+                <a href="https://www.instagram.com/fit7healthclub_haridwar/">Instagram</a> |
+                <a href="https://www.google.com/maps/search/?api=1&query=FIT7+by+M.+S.+Dhoni+Health+Club+Studio+Haridwar">Google Maps</a>
+            </p>
+            <p>&copy; FIT7 Haridwar</p>
+        </div>
+    </footer>
+
+    <!-- Cartoon lifter: the more you scroll, the higher he lifts the barbell -->
+    <div id="lifter" class="lifter lift-0">
+        <p id="lifter-text" class="lifter-text">Scroll to lift!</p>
+        <svg class="lifter-svg" viewBox="0 -20 120 170" role="img" aria-label="Cartoon lifter raising a barbell as you scroll">
+            <g class="l-figure">
+                <rect x="46" y="112" width="11" height="26" rx="5" fill="#F2B98C"/>
+                <rect x="63" y="112" width="11" height="26" rx="5" fill="#F2B98C"/>
+                <rect x="46" y="130" width="11" height="8" fill="#FFFFFF"/>
+                <rect x="63" y="130" width="11" height="8" fill="#FFFFFF"/>
+                <ellipse cx="50" cy="141" rx="11" ry="5" fill="#8A8F98"/>
+                <ellipse cx="70" cy="141" rx="11" ry="5" fill="#8A8F98"/>
+                <path d="M40 96 H80 L82 118 H62 L60 108 L58 118 H38 Z" fill="#F29A2E"/>
+                <path d="M42 54 Q60 48 78 54 L80 98 H40 Z" fill="#B9C7D6"/>
+                <circle cx="36" cy="60" r="11" fill="#F2B98C"/>
+                <circle cx="84" cy="60" r="11" fill="#F2B98C"/>
+                <rect x="54" y="42" width="12" height="10" fill="#F2B98C"/>
+                <circle cx="60" cy="28" r="19" fill="#F2B98C"/>
+                <path d="M41 27 Q41 6 61 7 Q80 8 79 27 Q72 15 60 17 Q48 15 41 27 Z" fill="#B8742F"/>
+                <ellipse cx="53" cy="30" rx="4" ry="5" fill="#FFFFFF"/>
+                <ellipse cx="67" cy="30" rx="4" ry="5" fill="#FFFFFF"/>
+                <circle cx="53" cy="31" r="2.5" fill="#3B7DD8"/>
+                <circle cx="67" cy="31" r="2.5" fill="#3B7DD8"/>
+                <path d="M54 39 Q60 44 66 39" stroke="#A8553A" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </g>
+            <rect class="l-arm" x="29" y="62" width="12" height="38" rx="6" fill="#F2B98C"/>
+            <rect class="l-arm" x="79" y="62" width="12" height="38" rx="6" fill="#F2B98C"/>
+            <g class="l-bar-group">
+                <rect x="8" y="98" width="104" height="5" rx="2" fill="#C9CED6"/>
+                <rect x="2" y="82" width="12" height="36" rx="4" fill="#5A6472"/>
+                <rect x="6" y="86" width="4" height="28" rx="2" fill="#8B96A5"/>
+                <rect x="106" y="82" width="12" height="36" rx="4" fill="#5A6472"/>
+                <rect x="110" y="86" width="4" height="28" rx="2" fill="#8B96A5"/>
+                <circle cx="35" cy="100" r="8" fill="#F2B98C"/>
+                <circle cx="85" cy="100" r="8" fill="#F2B98C"/>
+            </g>
+        </svg>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

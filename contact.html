@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Free Trial | FIT7 Haridwar</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <div id="progress" class="progress"></div>
+
+    <!-- Navbar: the page you are on gets class "active" -->
+    <header class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="brand">FIT<span>7</span> Haridwar</a>
+            <button type="button" id="menu-button">Menu</button>
+            <nav id="menu-links" class="menu-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="programs.html">Programs</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="contact.html#booking" class="nav-cta">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Book Your Free Trial</h1>
+                <p>Fill in the form. It opens WhatsApp with your request ready to send.</p>
+            </div>
+        </section>
+
+        <section class="section" id="booking">
+            <div class="container split">
+                <div>
+                    <h2 class="reveal">Booking Form</h2>
+                    <!--
+                        action points to the gym's WhatsApp chat link (wa.me).
+                        method="get" puts the message in the link, which is how wa.me reads it.
+                        script.js writes the message into the hidden box named "text".
+                    -->
+                    <form action="https://wa.me/917300730093" method="get" id="booking-form">
+                        <label for="fullname">Your name</label>
+                        <input type="text" id="fullname" name="who" class="textbox" required minlength="2" maxlength="50">
+
+                        <p class="form-label">What would you like?</p>
+                        <label class="choice"><input type="radio" name="session" value="a Free Trial" required> Free Trial</label>
+                        <label class="choice"><input type="radio" name="session" value="a Gym Tour"> Gym Tour</label>
+                        <label class="choice"><input type="radio" name="session" value="a Personal Training Inquiry"> Personal Training Inquiry</label>
+                        <label class="choice"><input type="radio" name="session" value="a Membership Inquiry"> Membership Inquiry</label>
+
+                        <div class="hidden">
+                            <input type="text" id="message-box" name="text">
+                        </div>
+
+                        <button type="submit" class="button">Book Now</button>
+                    </form>
+                </div>
+
+                <div>
+                    <h2 class="reveal">Contact Details</h2>
+                    <ul>
+                        <li>Call: <a href="tel:07300730093">073007 30093</a></li>
+                        <li>Instagram: <a href="https://www.instagram.com/fit7healthclub_haridwar/">@fit7healthclub_haridwar</a></li>
+                        <li>Address: Third Floor, Max Mall, opposite Jagat Petrol Pump, Ranipur Mod, Haridwar, Uttarakhand 249407</li>
+                        <li>Closing time: 10 PM</li>
+                    </ul>
+                    <a href="tel:07300730093" class="button button-dark">Call Us</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=FIT7+by+M.+S.+Dhoni+Health+Club+Studio+Haridwar" class="button">Open in Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section light-section">
+            <div class="container">
+                <h2 class="reveal">Frequently Asked Questions</h2>
+                <button type="button" class="faq-question">Do I need experience?</button>
+                <p class="faq-answer hidden">No. Beginners and college students are welcome, and our trainers help you start the right way.</p>
+
+                <button type="button" class="faq-question">What should I bring?</button>
+                <p class="faq-answer hidden">Comfortable clothes, sports shoes and a water bottle.</p>
+
+                <button type="button" class="faq-question">Can I try before joining?</button>
+                <p class="faq-answer hidden">Yes. Send a free trial request with the form above and the team will reply on WhatsApp.</p>
+
+                <button type="button" class="faq-question">Do you have personal trainers?</button>
+                <p class="faq-answer hidden">Yes. Personal training is available, planned around your goal.</p>
+
+                <button type="button" class="faq-question">What time do you close?</button>
+                <p class="faq-answer hidden">We close at 10 PM. Call 073007 30093 for batch timings.</p>
+
+                <button type="button" class="faq-question">Where are you?</button>
+                <p class="faq-answer hidden">Third Floor, Max Mall, opposite Jagat Petrol Pump, Ranipur Mod, Haridwar.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-title">FIT7 by M. S. Dhoni Health Club &amp; Studio, Haridwar</p>
+            <p>Third Floor, Max Mall, opposite Jagat Petrol Pump, Ranipur Mod, Haridwar, Uttarakhand 249407</p>
+            <p>Call: <a href="tel:07300730093">073007 30093</a> | Closes at 10 PM</p>
+            <p>
+                <a href="https://www.instagram.com/fit7healthclub_haridwar/">Instagram</a> |
+                <a href="https://www.google.com/maps/search/?api=1&query=FIT7+by+M.+S.+Dhoni+Health+Club+Studio+Haridwar">Google Maps</a>
+            </p>
+            <p>&copy; FIT7 Haridwar</p>
+        </div>
+    </footer>
+
+    <!-- Cartoon lifter: the more you scroll, the higher he lifts the barbell -->
+    <div id="lifter" class="lifter lift-0">
+        <p id="lifter-text" class="lifter-text">Scroll to lift!</p>
+        <svg class="lifter-svg" viewBox="0 -20 120 170" role="img" aria-label="Cartoon lifter raising a barbell as you scroll">
+            <g class="l-figure">
+                <rect x="46" y="112" width="11" height="26" rx="5" fill="#F2B98C"/>
+                <rect x="63" y="112" width="11" height="26" rx="5" fill="#F2B98C"/>
+                <rect x="46" y="130" width="11" height="8" fill="#FFFFFF"/>
+                <rect x="63" y="130" width="11" height="8" fill="#FFFFFF"/>
+                <ellipse cx="50" cy="141" rx="11" ry="5" fill="#8A8F98"/>
+                <ellipse cx="70" cy="141" rx="11" ry="5" fill="#8A8F98"/>
+                <path d="M40 96 H80 L82 118 H62 L60 108 L58 118 H38 Z" fill="#F29A2E"/>
+                <path d="M42 54 Q60 48 78 54 L80 98 H40 Z" fill="#B9C7D6"/>
+                <circle cx="36" cy="60" r="11" fill="#F2B98C"/>
+                <circle cx="84" cy="60" r="11" fill="#F2B98C"/>
+                <rect x="54" y="42" width="12" height="10" fill="#F2B98C"/>
+                <circle cx="60" cy="28" r="19" fill="#F2B98C"/>
+                <path d="M41 27 Q41 6 61 7 Q80 8 79 27 Q72 15 60 17 Q48 15 41 27 Z" fill="#B8742F"/>
+                <ellipse cx="53" cy="30" rx="4" ry="5" fill="#FFFFFF"/>
+                <ellipse cx="67" cy="30" rx="4" ry="5" fill="#FFFFFF"/>
+                <circle cx="53" cy="31" r="2.5" fill="#3B7DD8"/>
+                <circle cx="67" cy="31" r="2.5" fill="#3B7DD8"/>
+                <path d="M54 39 Q60 44 66 39" stroke="#A8553A" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </g>
+            <rect class="l-arm" x="29" y="62" width="12" height="38" rx="6" fill="#F2B98C"/>
+            <rect class="l-arm" x="79" y="62" width="12" height="38" rx="6" fill="#F2B98C"/>
+            <g class="l-bar-group">
+                <rect x="8" y="98" width="104" height="5" rx="2" fill="#C9CED6"/>
+                <rect x="2" y="82" width="12" height="36" rx="4" fill="#5A6472"/>
+                <rect x="6" y="86" width="4" height="28" rx="2" fill="#8B96A5"/>
+                <rect x="106" y="82" width="12" height="36" rx="4" fill="#5A6472"/>
+                <rect x="110" y="86" width="4" height="28" rx="2" fill="#8B96A5"/>
+                <circle cx="35" cy="100" r="8" fill="#F2B98C"/>
+                <circle cx="85" cy="100" r="8" fill="#F2B98C"/>
+            </g>
+        </svg>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
